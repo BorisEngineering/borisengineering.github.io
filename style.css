@@ -57,3 +57,10 @@ footer a { color: var(--gris); }
   .fil { grid-template-columns: repeat(2, 1fr); row-gap: 44px; }
   .fil::before, .fil i { display: none; }
 }
+
+.videos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.video { display: block; text-decoration: none; }
+.video img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; border: 1px solid var(--trait); transition: border-color .2s; }
+.video:hover img { border-color: var(--ambre); }
+.video span { display: block; margin-top: 10px; font: 700 16px/1.35 Carlito; color: var(--craie); }
+@media (max-width: 720px) { .videos { grid-template-columns: 1fr; gap: 24px; } }
